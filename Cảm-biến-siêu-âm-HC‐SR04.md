@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/0d13195d-0443-433b-a49f-ec5ec6154ec2)
+
 Để đo khoảng cách cụ thể của vật thể trong khoảng từ 2 đến 3 mét, bạn có thể sử dụng **cảm biến siêu âm HC-SR04**. Đây là một trong những cảm biến phổ biến nhất cho các ứng dụng đo khoảng cách nhờ vào độ chính xác và khả năng hoạt động tốt.
 
 ## Thông số kỹ thuật của cảm biến HC-SR04
@@ -18,6 +20,8 @@ Cảm biến HC-SR04 có 4 chân:
 ### Mã mẫu
 
 Dưới đây là đoạn mã mẫu để sử dụng cảm biến HC-SR04 với Arduino:
+
+![image](https://github.com/user-attachments/assets/70ae2a4f-b9ba-4d5f-a30e-6f236996e6d2)
 
 ```cpp
 #define TRIG_PIN 9
