@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/18c59b02-4a6b-4afe-9e77-09a7950eb51b)
+
 Để phát âm thanh từ thẻ nhớ với khả năng tích hợp dễ dàng vào NodeMCU hoặc Arduino, bạn có thể sử dụng **module DFPlayer Mini**. Đây là một module nhỏ gọn, dễ sử dụng và hỗ trợ phát nhiều định dạng âm thanh từ thẻ nhớ micro SD.
 
 ## Thông số kỹ thuật của DFPlayer Mini
